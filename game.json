@@ -1,0 +1,26 @@
+{
+  "title": "Godzilla: Destroy All Monsters Melee",
+  "slug": "godzilla-destroy-all-monsters-melee-gzde70",
+  "version": "0.1.0",
+  "android_package": "org.nimbusrecomp.godzilladestroyallmonstersmelee",
+  "games": [
+    {
+      "id": "GZDE70",
+      "title": "Godzilla: Destroy All Monsters Melee",
+      "console": "gc",
+      "main_dol_sha256": "3ff793ebc2c082bfa27ffd6e0d70903708f747a9a5392a887acd9ba7e6dd886d",
+      "target_fps": 0,
+      "idle": "",
+      "lift": {
+        "folder": "lift",
+        "options": [
+          "--pipeline",
+          "chain",
+          "--opt",
+          "O2"
+        ],
+        "disc_files": []
+      }
+    }
+  ]
+}
