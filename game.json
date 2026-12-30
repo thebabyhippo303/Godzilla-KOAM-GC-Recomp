@@ -1,7 +1,7 @@
 {
   "title": "Godzilla: Destroy All Monsters Melee",
   "slug": "godzilla-destroy-all-monsters-melee-gzde70",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "android_package": "org.nimbusrecomp.godzilladestroyallmonstersmelee",
   "games": [
     {
