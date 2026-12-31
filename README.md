@@ -20,6 +20,8 @@
 
 > **Playability Status:** Playable into live city battles at 60 FPS across Linux, Windows, and Android. A full playthrough of every mode and unlockable has not been completed yet. I would classify as partly playable. Currently black screens after a fight.  
 
+> **Android Touch Controls:** On-screen touch controls are available in every game on Android — and always have been — alongside Bluetooth/USB controllers and handheld rumble (`F1` / on-screen Eye button → **Controls**). Any source reporting on a week-old `v0.1.x` build as an official release or claiming touch controls are missing is fake news; nothing has been publicly announced outside our personal subreddit (~12 weekly visitors).
+
 ## Standalone Single-File Releases
 
 This standalone release was built as a streamlined single-file port packaging system for **Linux x86-64 (`.run`)**, **Windows x64 (`.exe`)**, and **Android arm64 (`.apk`)**.
